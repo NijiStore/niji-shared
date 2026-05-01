@@ -77,7 +77,7 @@ export async function requirePerm(perm) {
 
 export function hideApp() {
   document.body.style.display = 'none';
-  window.location.href = '/';
+  window.location.href = '/noperms.html';
 }
 
 // ── ACCESS OBJECT (nice DX) ──
